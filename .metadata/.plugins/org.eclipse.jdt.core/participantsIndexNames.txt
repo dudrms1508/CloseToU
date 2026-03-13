@@ -1,0 +1,21 @@
+INDEX VERSION 1.131
+C:\develop\closeTou\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2502458634.index
+\00_DOZO\src\main\java
+C:\develop\closeTou\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1019332653.index
+\00_ClosetoU\src\main\java
+C:\develop\closeTou\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3594857160.index
+\00_DOZO\src\main\java
+C:\develop\closeTou\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\278555185.index
+\00_ClosetoU\src\main\java
+C:\develop\closeTou\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\242434760.index
+\00_ClosetoU\src\main\java
+C:\develop\closeTou\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2608580833.index
+\00_ClosetoU\src\main\java
+C:\develop\closeTou\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3635519755.index
+\00_ClosetoU\src\main\java
+C:\develop\closeTou\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3450389004.index
+\00_ClosetoU\src\main\java
+C:\develop\closeTou\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2932473979.index
+\00_ClosetoU\src\main\java
+C:\develop\closeTou\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2123507274.index
+\00_ClosetoU\src\main\java

@@ -1,0 +1,158 @@
+
+section {
+	width: 1200px;
+	height: auto;
+	margin: 0 auto;
+	position: relative;
+	display: flex;
+}
+
+article .btn_small {
+	box-shadow:inset 0px 1px 0px 0px #fce2c1;
+	background-color:#ffc477;
+	border-radius:6px;
+	border:1px solid #eeb44f;
+	display:inline-block;
+	cursor:pointer;
+	color:#ffffff;
+	font-family:Arial;
+	font-size:15px;
+	font-weight:bold;
+	padding:13px 24px;
+	text-decoration:none;
+	text-shadow:0px 1px 0px #cc9f52;
+
+}
+
+article .btn_small:hover {
+	background-color:#fb9e25;
+}
+
+
+article .btn_small:active {
+	position:relative;
+	top:1px;
+}
+	
+
+section>* {
+	box-sizing: border-box;
+	float: left;
+}
+
+#sidemenu {
+	width: 20%;
+}
+
+article {
+	width: 80%;
+	height: auto;
+	box-sizing: border-box;
+	float: left;
+}
+
+#search_section {
+	width: 100%;
+	box-sizing: border-box;
+	border-left: 20px solid #FFB960;
+	border-right: 20px solid #FFB960;
+	float: left;
+}
+
+#search_bar {
+	width: 80%;
+	height: 85px;
+	border: 15px solid #ff8040;
+	font-size: 25px;
+}
+
+
+#search_button {
+
+	width: 70px;	
+
+}
+
+#search_option_toggle_btn {
+	background-color: none;
+}
+
+#show_options_textbox {
+	box-sizing: border-box;
+	width: 920px;
+	height: 75px;
+	border: none;
+}
+
+#categoryoptions>div {
+	display: inline-block;
+	width: 10%;
+}
+
+#option_view_area {
+	width: 100%;
+	align-content: center;
+}
+
+#search_option_box {
+	display: none;
+	align-items: center;
+}
+
+#item_area {
+	box-sizing: border-box;
+	border-top: 20px solid #FFB960;
+	border-left: 20px solid #fff8e6;
+	border-right: 20px solid #fff8e6;
+	width: 100%;
+	float: left;
+}
+
+#item_list {
+	width: 100%;
+	float: left;
+}
+
+.item_box {
+	box-sizing: border-box;
+	border-top: 10px solid #fff8e6;
+	float: left;
+	width: 20%;
+	height: 275px;
+	padding: 20px;
+	margin-top: 20px;
+}
+
+.item_thumbnail {
+	box-sizing: border-box;
+	width: 100%;
+	height: 150px;
+	object-fit: cover;
+	background-color: aquamarine;
+}
+
+.price_area {
+	text-align: center;
+}
+
+#pagebar_area {
+	width: 100%;
+	text-align: center;
+	font-size: 15px;
+	font-weight: bolder;
+	margin-bottom: 10px;
+}
+
+#pagebar_area>* {
+	display: inline-block;
+}
+
+#pagebar_area button {
+	height : 25px;
+	width : 10%;
+	padding-top: 3px;
+}
+
+#tbl-board {
+	width: 100%;
+}

@@ -1,0 +1,16 @@
+INDEX VERSION 1.4+C:\develop\closeTou\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+2774943680.index
+2544174455.index
+2932473979.index
+1019332653.index
+2079725415.index
+441054211.index
+3094753101.index
+647419044.index
+2123507274.index
+3635519755.index
+2608580833.index
+278555185.index
+242434760.index
+3450389004.index
+3786937434.index
